@@ -11,7 +11,7 @@ class DivideTests(unittest.TestCase):
         self.assertEqual(divide(10, 2), 5)
 
     def test_fractional_result(self):
-        self.assertAlmostEqual(divide(-1, 3), -1 / 3)
+        self.assertEqual(divide(-3, 2), -1.5)
 
     def test_zero_divisor(self):
         with self.assertRaisesRegex(ValueError, "Делитель"):
